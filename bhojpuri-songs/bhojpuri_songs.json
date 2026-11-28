@@ -574,5 +574,23 @@
     "addedAt": "2026-11-27T16:26:23.801Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 36,
+    "name": "जन्नत के सुख (4K) #Khesari Lal Yadav",
+    "nameEn": "जन्नत के सुख (4K) #Khesari Lal Yadav",
+    "singer": "#Shilpi Raj",
+    "singerEn": "#Shilpi Raj",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "4-zWvsfMY38",
+    "youtubeId": "4-zWvsfMY38",
+    "embedUrl": "https://www.youtube.com/embed/4-zWvsfMY38",
+    "originalUrl": "https://www.youtube.com/watch?v=4-zWvsfMY38",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/4-zWvsfMY38/hqdefault.jpg",
+    "addedAt": "2026-11-28T15:19:12.226Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
