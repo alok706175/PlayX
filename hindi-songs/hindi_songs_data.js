@@ -2858,5 +2858,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-11-28T15:19:01.535Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 250,
+    "name": "Guzarish (Hindi Full video song) |New trending song",
+    "nameEn": "Guzarish (Hindi Full video song) |New trending song",
+    "singer": "Jaya Sri Ram",
+    "singerEn": "Jaya Sri Ram",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "Q0rVCxy4H3A",
+    "youtubeId": "Q0rVCxy4H3A",
+    "embedUrl": "https://www.youtube.com/embed/Q0rVCxy4H3A",
+    "originalUrl": "https://www.youtube.com/watch?v=Q0rVCxy4H3A",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Q0rVCxy4H3A/hqdefault.jpg",
+    "addedAt": "2026-11-28T15:19:04.751Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
