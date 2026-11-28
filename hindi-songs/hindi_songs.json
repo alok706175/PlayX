@@ -2875,5 +2875,23 @@
     "addedAt": "2026-11-28T15:19:04.751Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 251,
+    "name": "DILBAR Full Song",
+    "nameEn": "DILBAR Full Song",
+    "singer": "Satyameva Jayate",
+    "singerEn": "Satyameva Jayate",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "TRa9IMvccjg",
+    "youtubeId": "TRa9IMvccjg",
+    "embedUrl": "https://www.youtube.com/embed/TRa9IMvccjg",
+    "originalUrl": "https://www.youtube.com/watch?v=TRa9IMvccjg",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/TRa9IMvccjg/hqdefault.jpg",
+    "addedAt": "2026-11-28T15:19:08.550Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
