@@ -1,5 +1,26 @@
 [
   {
+    "id": 255,
+    "name": "Bollywood New Love Songs 2024",
+    "nameEn": "Bollywood New Love Songs 2024",
+    "singer": "New Hindi Songs",
+    "singerEn": "New Hindi Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "ZoddnggFeXQ",
+    "youtubeId": "ZoddnggFeXQ",
+    "embedUrl": "https://www.youtube.com/embed/ZoddnggFeXQ",
+    "originalUrl": "https://www.youtube.com/watch?v=ZoddnggFeXQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ZoddnggFeXQ/hqdefault.jpg",
+    "addedAt": "2026-11-29T15:21:55.688Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "hindi",
+    "categoryName": "Hindi Songs",
+    "savedTo": "hindi-songs/hindi_songs.json"
+  },
+  {
     "id": 254,
     "name": "Latest Trending Songs 2026",
     "nameEn": "Latest Trending Songs 2026",
