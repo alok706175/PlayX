@@ -2929,5 +2929,23 @@
     "addedAt": "2026-11-29T15:21:46.547Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 254,
+    "name": "Latest Trending Songs 2026",
+    "nameEn": "Latest Trending Songs 2026",
+    "singer": "New Hindi Love Songs Playlist",
+    "singerEn": "New Hindi Love Songs Playlist",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "PdI68kIjVbU",
+    "youtubeId": "PdI68kIjVbU",
+    "embedUrl": "https://www.youtube.com/embed/PdI68kIjVbU",
+    "originalUrl": "https://www.youtube.com/watch?v=PdI68kIjVbU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/PdI68kIjVbU/hqdefault.jpg",
+    "addedAt": "2026-11-29T15:21:50.242Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
