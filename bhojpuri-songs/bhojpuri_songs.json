@@ -610,5 +610,23 @@
     "addedAt": "2026-11-28T15:19:14.628Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 38,
+    "name": "Video",
+    "nameEn": "Video",
+    "singer": "4 किलो",
+    "singerEn": "4 किलो",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "peSVtTCCXNE",
+    "youtubeId": "peSVtTCCXNE",
+    "embedUrl": "https://www.youtube.com/embed/peSVtTCCXNE",
+    "originalUrl": "https://www.youtube.com/watch?v=peSVtTCCXNE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/peSVtTCCXNE/hqdefault.jpg",
+    "addedAt": "2026-11-30T18:50:12.913Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
