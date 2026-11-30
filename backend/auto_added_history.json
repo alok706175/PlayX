@@ -1,5 +1,26 @@
 [
   {
+    "id": 10,
+    "name": "Dollar : Sabi Bhinder (Full Video)",
+    "nameEn": "Dollar : Sabi Bhinder (Full Video)",
+    "singer": "The Kidd",
+    "singerEn": "The Kidd",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "daCW-oicRPs",
+    "youtubeId": "daCW-oicRPs",
+    "embedUrl": "https://www.youtube.com/embed/daCW-oicRPs",
+    "originalUrl": "https://www.youtube.com/watch?v=daCW-oicRPs",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/daCW-oicRPs/hqdefault.jpg",
+    "addedAt": "2026-11-30T18:50:29.841Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "punjabi",
+    "categoryName": "Punjabi Songs",
+    "savedTo": "punjabi-songs/punjabi_songs.json"
+  },
+  {
     "id": 9,
     "name": "Star Loht Sahab| Latest Punjabi Songs 2026",
     "nameEn": "Star Loht Sahab| Latest Punjabi Songs 2026",
