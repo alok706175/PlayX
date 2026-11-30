@@ -2984,5 +2984,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-11-29T15:21:57.604Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 257,
+    "name": "'Chittiyaan Kalaiyaan' FULL VIDEO SONG",
+    "nameEn": "'Chittiyaan Kalaiyaan' FULL VIDEO SONG",
+    "singer": "Roy",
+    "singerEn": "Roy",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "zpsVpnvFfZQ",
+    "youtubeId": "zpsVpnvFfZQ",
+    "embedUrl": "https://www.youtube.com/embed/zpsVpnvFfZQ",
+    "originalUrl": "https://www.youtube.com/watch?v=zpsVpnvFfZQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/zpsVpnvFfZQ/hqdefault.jpg",
+    "addedAt": "2026-11-30T18:50:09.265Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
