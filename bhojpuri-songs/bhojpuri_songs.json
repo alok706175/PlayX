@@ -664,5 +664,23 @@
     "addedAt": "2026-12-02T01:49:38.014Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 41,
+    "name": "Video",
+    "nameEn": "Video",
+    "singer": "फोटउवा लेके हाथ में",
+    "singerEn": "फोटउवा लेके हाथ में",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "sO-tw97a_2g",
+    "youtubeId": "sO-tw97a_2g",
+    "embedUrl": "https://www.youtube.com/embed/sO-tw97a_2g",
+    "originalUrl": "https://www.youtube.com/watch?v=sO-tw97a_2g",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/sO-tw97a_2g/hqdefault.jpg",
+    "addedAt": "2026-12-02T01:49:40.514Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
