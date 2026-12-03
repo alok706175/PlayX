@@ -3019,5 +3019,23 @@
     "addedAt": "2026-12-02T01:49:17.951Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 259,
+    "name": "Tere Liye",
+    "nameEn": "Tere Liye",
+    "singer": "Hits Of Atif Aslam",
+    "singerEn": "Hits Of Atif Aslam",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "R-6av-hWbek",
+    "youtubeId": "R-6av-hWbek",
+    "embedUrl": "https://www.youtube.com/embed/R-6av-hWbek",
+    "originalUrl": "https://www.youtube.com/watch?v=R-6av-hWbek",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/R-6av-hWbek/hqdefault.jpg",
+    "addedAt": "2026-12-03T06:45:30.862Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
