@@ -1,5 +1,26 @@
 [
   {
+    "id": 44,
+    "name": "नई गड़िया #Khesari Lal Yadav & Shilpi Raj | Rani | New Video Song 2026",
+    "nameEn": "नई गड़िया #Khesari Lal Yadav & Shilpi Raj | Rani | New Video Song 2026",
+    "singer": "NAYI GADIYA",
+    "singerEn": "NAYI GADIYA",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "4qVBP8iExfA",
+    "youtubeId": "4qVBP8iExfA",
+    "embedUrl": "https://www.youtube.com/embed/4qVBP8iExfA",
+    "originalUrl": "https://www.youtube.com/watch?v=4qVBP8iExfA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/4qVBP8iExfA/hqdefault.jpg",
+    "addedAt": "2026-12-03T06:45:48.518Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "bhojpuri",
+    "categoryName": "Bhojpuri Songs",
+    "savedTo": "bhojpuri-songs/bhojpuri_songs.json"
+  },
+  {
     "id": 43,
     "name": "Choliya Ke Hook (Music Video): Samar Singh",
     "nameEn": "Choliya Ke Hook (Music Video): Samar Singh",
@@ -2073,26 +2094,5 @@
     "categoryKey": "saawan",
     "categoryName": "Saawan Songs",
     "savedTo": "saawan-songs/saawan_songs.json"
-  },
-  {
-    "id": 1,
-    "name": "G.O.A.T. Diljit Dosanjh",
-    "nameEn": "G.O.A.T. Diljit Dosanjh",
-    "singer": "Diljit Dosanjh",
-    "singerEn": "Diljit Dosanjh",
-    "category": "Punjabi Songs",
-    "tag": "Bhangra Beats",
-    "videoId": "cl0a3i2wFcc",
-    "youtubeId": "cl0a3i2wFcc",
-    "embedUrl": "https://www.youtube.com/embed/cl0a3i2wFcc",
-    "originalUrl": "https://www.youtube.com/watch?v=cl0a3i2wFcc",
-    "duration": "03:45",
-    "thumbnail": "https://i.ytimg.com/vi/cl0a3i2wFcc/hqdefault.jpg",
-    "addedAt": "2026-10-10T18:45:34.512Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "punjabi",
-    "categoryName": "Punjabi Songs",
-    "savedTo": "punjabi-songs/punjabi_songs.json"
   }
 ]
