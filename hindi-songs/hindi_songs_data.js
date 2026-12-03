@@ -3038,5 +3038,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-03T06:45:30.862Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 260,
+    "name": "Dil Ka Kya Kare 2.0",
+    "nameEn": "Dil Ka Kya Kare 2.0",
+    "singer": "Mahira Sharma",
+    "singerEn": "Mahira Sharma",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "gLlA2EovYDg",
+    "youtubeId": "gLlA2EovYDg",
+    "embedUrl": "https://www.youtube.com/embed/gLlA2EovYDg",
+    "originalUrl": "https://www.youtube.com/watch?v=gLlA2EovYDg",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/gLlA2EovYDg/hqdefault.jpg",
+    "addedAt": "2026-12-03T06:45:33.888Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
