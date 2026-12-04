@@ -754,5 +754,23 @@
     "addedAt": "2026-12-04T14:35:25.271Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 46,
+    "name": "Tut Jai Palang Raja Ji | Bhojpuri Song",
+    "nameEn": "Tut Jai Palang Raja Ji | Bhojpuri Song",
+    "singer": "#VIDEO #Khesari Lal #Aamrapali Dubey | टूट जाई पलंग राजा जी",
+    "singerEn": "#VIDEO #Khesari Lal #Aamrapali Dubey | टूट जाई पलंग राजा जी",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "Nd3PmNWqpPQ",
+    "youtubeId": "Nd3PmNWqpPQ",
+    "embedUrl": "https://www.youtube.com/embed/Nd3PmNWqpPQ",
+    "originalUrl": "https://www.youtube.com/watch?v=Nd3PmNWqpPQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Nd3PmNWqpPQ/hqdefault.jpg",
+    "addedAt": "2026-12-04T14:35:28.298Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
