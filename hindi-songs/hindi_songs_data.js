@@ -3092,5 +3092,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-04T14:35:04.619Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 263,
+    "name": "New Song 2026",
+    "nameEn": "New Song 2026",
+    "singer": "New Hindi Romantic Song 2026",
+    "singerEn": "New Hindi Romantic Song 2026",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "eqaJg-8mZ8U",
+    "youtubeId": "eqaJg-8mZ8U",
+    "embedUrl": "https://www.youtube.com/embed/eqaJg-8mZ8U",
+    "originalUrl": "https://www.youtube.com/watch?v=eqaJg-8mZ8U",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/eqaJg-8mZ8U/hqdefault.jpg",
+    "addedAt": "2026-12-04T14:35:20.746Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
