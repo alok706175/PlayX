@@ -3074,5 +3074,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-03T06:45:36.418Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 262,
+    "name": "Dil Laga Liya #Dj Remix Song",
+    "nameEn": "Dil Laga Liya #Dj Remix Song",
+    "singer": "Insta Trending Hindi Dj #Gana",
+    "singerEn": "Insta Trending Hindi Dj #Gana",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "SxWf2jxhqhM",
+    "youtubeId": "SxWf2jxhqhM",
+    "embedUrl": "https://www.youtube.com/embed/SxWf2jxhqhM",
+    "originalUrl": "https://www.youtube.com/watch?v=SxWf2jxhqhM",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/SxWf2jxhqhM/hqdefault.jpg",
+    "addedAt": "2026-12-04T14:35:04.619Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
