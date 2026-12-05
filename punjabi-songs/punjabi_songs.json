@@ -178,5 +178,23 @@
     "addedAt": "2026-11-30T18:50:32.037Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 12,
+    "name": "Top Trending Songs 2026 ❤️",
+    "nameEn": "Top Trending Songs 2026 ❤️",
+    "singer": "Best Hindi, Urdu & Punjabi Songs",
+    "singerEn": "Best Hindi, Urdu & Punjabi Songs",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "MNcuy8_YMlE",
+    "youtubeId": "MNcuy8_YMlE",
+    "embedUrl": "https://www.youtube.com/embed/MNcuy8_YMlE",
+    "originalUrl": "https://www.youtube.com/watch?v=MNcuy8_YMlE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/MNcuy8_YMlE/hqdefault.jpg",
+    "addedAt": "2026-12-05T15:25:42.445Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
