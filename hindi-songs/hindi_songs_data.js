@@ -3128,5 +3128,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-05T15:25:48.849Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 265,
+    "name": "New Song 2026",
+    "nameEn": "New Song 2026",
+    "singer": "Top 05",
+    "singerEn": "Top 05",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "94BONoa1BBo",
+    "youtubeId": "94BONoa1BBo",
+    "embedUrl": "https://www.youtube.com/embed/94BONoa1BBo",
+    "originalUrl": "https://www.youtube.com/watch?v=94BONoa1BBo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/94BONoa1BBo/hqdefault.jpg",
+    "addedAt": "2026-12-06T15:27:37.325Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
