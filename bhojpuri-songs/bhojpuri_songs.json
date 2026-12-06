@@ -898,5 +898,23 @@
     "addedAt": "2026-12-06T15:27:58.775Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 54,
+    "name": "खेसारी लाल यादव",
+    "nameEn": "खेसारी लाल यादव",
+    "singer": "#khesarilalyadav #shilpiraj",
+    "singerEn": "#khesarilalyadav #shilpiraj",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "JWaESKVkf4M",
+    "youtubeId": "JWaESKVkf4M",
+    "embedUrl": "https://www.youtube.com/embed/JWaESKVkf4M",
+    "originalUrl": "https://www.youtube.com/watch?v=JWaESKVkf4M",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/JWaESKVkf4M/hqdefault.jpg",
+    "addedAt": "2026-12-06T15:28:01.376Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
