@@ -880,5 +880,23 @@
     "addedAt": "2026-12-06T15:27:55.478Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 53,
+    "name": "#Video",
+    "nameEn": "#Video",
+    "singer": "गवानावा ना जाईब रे",
+    "singerEn": "गवानावा ना जाईब रे",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "FC1m0rEJgXc",
+    "youtubeId": "FC1m0rEJgXc",
+    "embedUrl": "https://www.youtube.com/embed/FC1m0rEJgXc",
+    "originalUrl": "https://www.youtube.com/watch?v=FC1m0rEJgXc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/FC1m0rEJgXc/hqdefault.jpg",
+    "addedAt": "2026-12-06T15:27:58.775Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
