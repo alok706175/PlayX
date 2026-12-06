@@ -862,5 +862,23 @@
     "addedAt": "2026-12-06T15:27:53.084Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 52,
+    "name": "मोर करेजा हो",
+    "nameEn": "मोर करेजा हो",
+    "singer": "Power Star #Pawan Singh",
+    "singerEn": "Power Star #Pawan Singh",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "YeFkmNoCztM",
+    "youtubeId": "YeFkmNoCztM",
+    "embedUrl": "https://www.youtube.com/embed/YeFkmNoCztM",
+    "originalUrl": "https://www.youtube.com/watch?v=YeFkmNoCztM",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/YeFkmNoCztM/hqdefault.jpg",
+    "addedAt": "2026-12-06T15:27:55.478Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
