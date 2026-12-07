@@ -970,5 +970,23 @@
     "addedAt": "2026-12-07T18:54:02.251Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 58,
+    "name": "नाच देख के Nach Dekh Ke",
+    "nameEn": "नाच देख के Nach Dekh Ke",
+    "singer": "Khesari Lal Yadav & Srishti Bharti",
+    "singerEn": "Khesari Lal Yadav & Srishti Bharti",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "mE7r5QBqF7E",
+    "youtubeId": "mE7r5QBqF7E",
+    "embedUrl": "https://www.youtube.com/embed/mE7r5QBqF7E",
+    "originalUrl": "https://www.youtube.com/watch?v=mE7r5QBqF7E",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/mE7r5QBqF7E/hqdefault.jpg",
+    "addedAt": "2026-12-07T18:54:04.688Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
