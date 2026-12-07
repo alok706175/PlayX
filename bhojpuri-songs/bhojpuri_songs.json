@@ -952,5 +952,23 @@
     "addedAt": "2026-12-07T18:53:59.462Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 57,
+    "name": "बारात लेके",
+    "nameEn": "बारात लेके",
+    "singer": "#Ritesh_Pandey & #Priyanka Singh",
+    "singerEn": "#Ritesh_Pandey & #Priyanka Singh",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "v30M6fCcQV8",
+    "youtubeId": "v30M6fCcQV8",
+    "embedUrl": "https://www.youtube.com/embed/v30M6fCcQV8",
+    "originalUrl": "https://www.youtube.com/watch?v=v30M6fCcQV8",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/v30M6fCcQV8/hqdefault.jpg",
+    "addedAt": "2026-12-07T18:54:02.251Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
