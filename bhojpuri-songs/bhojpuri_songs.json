@@ -988,5 +988,23 @@
     "addedAt": "2026-12-07T18:54:04.688Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 59,
+    "name": "#Video राजा हो #Akshara Singh & Chandra Shekhar Ojha",
+    "nameEn": "#Video राजा हो #Akshara Singh & Chandra Shekhar Ojha",
+    "singer": "New Bhojpuri Song 2026",
+    "singerEn": "New Bhojpuri Song 2026",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "T54QTnVzPX4",
+    "youtubeId": "T54QTnVzPX4",
+    "embedUrl": "https://www.youtube.com/embed/T54QTnVzPX4",
+    "originalUrl": "https://www.youtube.com/watch?v=T54QTnVzPX4",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/T54QTnVzPX4/hqdefault.jpg",
+    "addedAt": "2026-12-07T18:54:08.276Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
