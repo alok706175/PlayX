@@ -214,5 +214,23 @@
     "addedAt": "2026-12-08T17:57:39.786Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 14,
+    "name": "Power  ( Official Video ) Himmat sandhu",
+    "nameEn": "Power  ( Official Video ) Himmat sandhu",
+    "singer": "Kahlon",
+    "singerEn": "Kahlon",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "3_DP8RaOLEo",
+    "youtubeId": "3_DP8RaOLEo",
+    "embedUrl": "https://www.youtube.com/embed/3_DP8RaOLEo",
+    "originalUrl": "https://www.youtube.com/watch?v=3_DP8RaOLEo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/3_DP8RaOLEo/hqdefault.jpg",
+    "addedAt": "2026-12-08T17:57:42.060Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
