@@ -232,5 +232,23 @@
     "addedAt": "2026-12-08T17:57:42.060Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 15,
+    "name": "CHAIN GAWACHA",
+    "nameEn": "CHAIN GAWACHA",
+    "singer": "VARINDER BRAR",
+    "singerEn": "VARINDER BRAR",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "xBHiYwNfriQ",
+    "youtubeId": "xBHiYwNfriQ",
+    "embedUrl": "https://www.youtube.com/embed/xBHiYwNfriQ",
+    "originalUrl": "https://www.youtube.com/watch?v=xBHiYwNfriQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/xBHiYwNfriQ/hqdefault.jpg",
+    "addedAt": "2026-12-08T17:57:44.284Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
