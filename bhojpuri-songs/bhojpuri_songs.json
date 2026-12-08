@@ -1006,5 +1006,23 @@
     "addedAt": "2026-12-07T18:54:08.276Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 60,
+    "name": "🔥 VIDEO – GHAGHRA GULABI",
+    "nameEn": "🔥 VIDEO – GHAGHRA GULABI",
+    "singer": "LATEST BHOJPURI SONG 2026",
+    "singerEn": "LATEST BHOJPURI SONG 2026",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "ldSBCI4E-lE",
+    "youtubeId": "ldSBCI4E-lE",
+    "embedUrl": "https://www.youtube.com/embed/ldSBCI4E-lE",
+    "originalUrl": "https://www.youtube.com/watch?v=ldSBCI4E-lE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ldSBCI4E-lE/hqdefault.jpg",
+    "addedAt": "2026-12-08T17:57:25.248Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]

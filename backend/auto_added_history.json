@@ -1,5 +1,26 @@
 [
   {
+    "id": 60,
+    "name": "🔥 VIDEO – GHAGHRA GULABI",
+    "nameEn": "🔥 VIDEO – GHAGHRA GULABI",
+    "singer": "LATEST BHOJPURI SONG 2026",
+    "singerEn": "LATEST BHOJPURI SONG 2026",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "ldSBCI4E-lE",
+    "youtubeId": "ldSBCI4E-lE",
+    "embedUrl": "https://www.youtube.com/embed/ldSBCI4E-lE",
+    "originalUrl": "https://www.youtube.com/watch?v=ldSBCI4E-lE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ldSBCI4E-lE/hqdefault.jpg",
+    "addedAt": "2026-12-08T17:57:25.248Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "bhojpuri",
+    "categoryName": "Bhojpuri Songs",
+    "savedTo": "bhojpuri-songs/bhojpuri_songs.json"
+  },
+  {
     "id": 59,
     "name": "#Video राजा हो #Akshara Singh & Chandra Shekhar Ojha",
     "nameEn": "#Video राजा हो #Akshara Singh & Chandra Shekhar Ojha",
@@ -2077,26 +2098,5 @@
     "categoryKey": "bhojpuri",
     "categoryName": "Bhojpuri Songs",
     "savedTo": "bhojpuri-songs/bhojpuri_songs.json"
-  },
-  {
-    "id": 224,
-    "name": "New Trending Love Songs ❤️ Best Hindi Love Songs",
-    "nameEn": "New Trending Love Songs ❤️ Best Hindi Love Songs",
-    "singer": "Latest Romantic Songs Playlist",
-    "singerEn": "Latest Romantic Songs Playlist",
-    "category": "Romantic",
-    "tag": "Bollywood Hits",
-    "videoId": "jhpERTC-0wc",
-    "youtubeId": "jhpERTC-0wc",
-    "embedUrl": "https://www.youtube.com/embed/jhpERTC-0wc",
-    "originalUrl": "https://www.youtube.com/watch?v=jhpERTC-0wc",
-    "duration": "--:--",
-    "thumbnail": "https://i.ytimg.com/vi/jhpERTC-0wc/hqdefault.jpg",
-    "addedAt": "2026-11-17T15:45:29.106Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "hindi",
-    "categoryName": "Hindi Songs",
-    "savedTo": "hindi-songs/hindi_songs.json"
   }
 ]
