@@ -3146,5 +3146,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-06T15:27:37.325Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 266,
+    "name": "Naam Chale",
+    "nameEn": "Naam Chale",
+    "singer": "Vikram Sarkar - Topic",
+    "singerEn": "Vikram Sarkar - Topic",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "qhmcMuq2Gfs",
+    "youtubeId": "qhmcMuq2Gfs",
+    "embedUrl": "https://www.youtube.com/embed/qhmcMuq2Gfs",
+    "originalUrl": "https://www.youtube.com/watch?v=qhmcMuq2Gfs",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/qhmcMuq2Gfs/hqdefault.jpg",
+    "addedAt": "2026-12-08T17:58:03.507Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
