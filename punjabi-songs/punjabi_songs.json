@@ -250,5 +250,23 @@
     "addedAt": "2026-12-08T17:57:44.284Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 16,
+    "name": "Churi Khan Bhaini Ft Shipra Goyal",
+    "nameEn": "Churi Khan Bhaini Ft Shipra Goyal",
+    "singer": "Punjabi Songs 2021",
+    "singerEn": "Punjabi Songs 2021",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "E4OY80A_6tk",
+    "youtubeId": "E4OY80A_6tk",
+    "embedUrl": "https://www.youtube.com/embed/E4OY80A_6tk",
+    "originalUrl": "https://www.youtube.com/watch?v=E4OY80A_6tk",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/E4OY80A_6tk/hqdefault.jpg",
+    "addedAt": "2026-12-09T20:22:08.215Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
