@@ -268,5 +268,23 @@
     "addedAt": "2026-12-09T20:22:08.215Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 17,
+    "name": "Ainak (Full Video)",
+    "nameEn": "Ainak (Full Video)",
+    "singer": "Gulab Sidhu",
+    "singerEn": "Gulab Sidhu",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "SwuiwcwtPYE",
+    "youtubeId": "SwuiwcwtPYE",
+    "embedUrl": "https://www.youtube.com/embed/SwuiwcwtPYE",
+    "originalUrl": "https://www.youtube.com/watch?v=SwuiwcwtPYE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/SwuiwcwtPYE/hqdefault.jpg",
+    "addedAt": "2026-12-09T20:22:10.147Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
