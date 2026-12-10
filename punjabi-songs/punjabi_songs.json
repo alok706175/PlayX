@@ -286,5 +286,23 @@
     "addedAt": "2026-12-09T20:22:10.147Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 18,
+    "name": "Official Video | Shree Brar | Dev Kharoud | Prince Kanwaljeet | Punjabi Song 2023",
+    "nameEn": "Official Video | Shree Brar | Dev Kharoud | Prince Kanwaljeet | Punjabi Song 2023",
+    "singer": "YAHAMA",
+    "singerEn": "YAHAMA",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "xhrZ2FtlOlY",
+    "youtubeId": "xhrZ2FtlOlY",
+    "embedUrl": "https://www.youtube.com/embed/xhrZ2FtlOlY",
+    "originalUrl": "https://www.youtube.com/watch?v=xhrZ2FtlOlY",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/xhrZ2FtlOlY/hqdefault.jpg",
+    "addedAt": "2026-12-10T22:15:53.398Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
