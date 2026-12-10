@@ -304,5 +304,23 @@
     "addedAt": "2026-12-10T22:15:53.398Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 19,
+    "name": "Winter Vibes Khan Bhaini",
+    "nameEn": "Winter Vibes Khan Bhaini",
+    "singer": "Guri Nimana",
+    "singerEn": "Guri Nimana",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "haxrL5VZQNM",
+    "youtubeId": "haxrL5VZQNM",
+    "embedUrl": "https://www.youtube.com/embed/haxrL5VZQNM",
+    "originalUrl": "https://www.youtube.com/watch?v=haxrL5VZQNM",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/haxrL5VZQNM/hqdefault.jpg",
+    "addedAt": "2026-12-10T22:15:56.000Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
