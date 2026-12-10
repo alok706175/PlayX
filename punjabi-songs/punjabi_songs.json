@@ -322,5 +322,23 @@
     "addedAt": "2026-12-10T22:15:56.000Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 20,
+    "name": "Have Mercy",
+    "nameEn": "Have Mercy",
+    "singer": "Jerry x Happy Raikoti ft. Pranjal Dahiya",
+    "singerEn": "Jerry x Happy Raikoti ft. Pranjal Dahiya",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "ihVx0_Qn5fA",
+    "youtubeId": "ihVx0_Qn5fA",
+    "embedUrl": "https://www.youtube.com/embed/ihVx0_Qn5fA",
+    "originalUrl": "https://www.youtube.com/watch?v=ihVx0_Qn5fA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ihVx0_Qn5fA/hqdefault.jpg",
+    "addedAt": "2026-12-10T22:15:58.008Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
