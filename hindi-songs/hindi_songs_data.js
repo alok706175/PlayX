@@ -3182,5 +3182,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-10T22:15:31.937Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 268,
+    "name": "Instagram Trending Hindi Songs 2026",
+    "nameEn": "Instagram Trending Hindi Songs 2026",
+    "singer": "Most Viral Songs 2026",
+    "singerEn": "Most Viral Songs 2026",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "h0fVmjV3FTk",
+    "youtubeId": "h0fVmjV3FTk",
+    "embedUrl": "https://www.youtube.com/embed/h0fVmjV3FTk",
+    "originalUrl": "https://www.youtube.com/watch?v=h0fVmjV3FTk",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/h0fVmjV3FTk/hqdefault.jpg",
+    "addedAt": "2026-12-11T23:07:19.015Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
