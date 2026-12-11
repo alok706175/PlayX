@@ -3200,5 +3200,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-11T23:07:19.015Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 269,
+    "name": "Marhaba Dharmesh D, Amy Aela, Divya Kumar, Abhishek Thakur",
+    "nameEn": "Marhaba Dharmesh D, Amy Aela, Divya Kumar, Abhishek Thakur",
+    "singer": "New Hindi Song 2025",
+    "singerEn": "New Hindi Song 2025",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "uEaGln-uq7A",
+    "youtubeId": "uEaGln-uq7A",
+    "embedUrl": "https://www.youtube.com/embed/uEaGln-uq7A",
+    "originalUrl": "https://www.youtube.com/watch?v=uEaGln-uq7A",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/uEaGln-uq7A/hqdefault.jpg",
+    "addedAt": "2026-12-11T23:07:26.649Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
