@@ -1078,5 +1078,23 @@
     "addedAt": "2026-12-09T20:21:58.248Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 64,
+    "name": "# LAGELU KANTAAP GORIYA",
+    "nameEn": "# LAGELU KANTAAP GORIYA",
+    "singer": "लागेलु कंटाप गोरिया",
+    "singerEn": "लागेलु कंटाप गोरिया",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "1Bathacj5iw",
+    "youtubeId": "1Bathacj5iw",
+    "embedUrl": "https://www.youtube.com/embed/1Bathacj5iw",
+    "originalUrl": "https://www.youtube.com/watch?v=1Bathacj5iw",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/1Bathacj5iw/hqdefault.jpg",
+    "addedAt": "2026-12-11T23:07:33.091Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
