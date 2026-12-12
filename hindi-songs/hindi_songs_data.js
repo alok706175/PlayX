@@ -3272,5 +3272,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-12T21:52:49.484Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 273,
+    "name": "Radhimaa (Music Video) | Bhagyashri Borse | Vivek | Thejo Bharathwaj | Think Indie",
+    "nameEn": "Radhimaa (Music Video) | Bhagyashri Borse | Vivek | Thejo Bharathwaj | Think Indie",
+    "singer": "@SaiAbhyankkar",
+    "singerEn": "@SaiAbhyankkar",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "jR3rWCBeO6M",
+    "youtubeId": "jR3rWCBeO6M",
+    "embedUrl": "https://www.youtube.com/embed/jR3rWCBeO6M",
+    "originalUrl": "https://www.youtube.com/watch?v=jR3rWCBeO6M",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/jR3rWCBeO6M/hqdefault.jpg",
+    "addedAt": "2026-12-12T21:52:51.016Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
