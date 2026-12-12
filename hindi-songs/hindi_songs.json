@@ -3253,5 +3253,23 @@
     "addedAt": "2026-12-12T21:52:43.337Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 272,
+    "name": "Casa Tupka Anthemo",
+    "nameEn": "Casa Tupka Anthemo",
+    "singer": "@YoYoHoneySingh  feat. Priyanshi",
+    "singerEn": "@YoYoHoneySingh  feat. Priyanshi",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "vRjaGgDsWSo",
+    "youtubeId": "vRjaGgDsWSo",
+    "embedUrl": "https://www.youtube.com/embed/vRjaGgDsWSo",
+    "originalUrl": "https://www.youtube.com/watch?v=vRjaGgDsWSo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/vRjaGgDsWSo/hqdefault.jpg",
+    "addedAt": "2026-12-12T21:52:49.484Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
