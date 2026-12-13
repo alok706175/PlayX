@@ -412,5 +412,23 @@
     "addedAt": "2026-12-13T21:10:36.191Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 25,
+    "name": "Latest Punjabi Hits",
+    "nameEn": "Latest Punjabi Hits",
+    "singer": "Non Stop Punjabi Songs",
+    "singerEn": "Non Stop Punjabi Songs",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "bnjvPUZ2OA0",
+    "youtubeId": "bnjvPUZ2OA0",
+    "embedUrl": "https://www.youtube.com/embed/bnjvPUZ2OA0",
+    "originalUrl": "https://www.youtube.com/watch?v=bnjvPUZ2OA0",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/bnjvPUZ2OA0/hqdefault.jpg",
+    "addedAt": "2026-12-13T21:10:37.931Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
