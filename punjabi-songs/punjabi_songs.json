@@ -430,5 +430,23 @@
     "addedAt": "2026-12-13T21:10:37.931Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 26,
+    "name": "FAKE: Guntash Khehra",
+    "nameEn": "FAKE: Guntash Khehra",
+    "singer": "Latest Punjabi Song 2024",
+    "singerEn": "Latest Punjabi Song 2024",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "G6Sd8-8mlxs",
+    "youtubeId": "G6Sd8-8mlxs",
+    "embedUrl": "https://www.youtube.com/embed/G6Sd8-8mlxs",
+    "originalUrl": "https://www.youtube.com/watch?v=G6Sd8-8mlxs",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/G6Sd8-8mlxs/hqdefault.jpg",
+    "addedAt": "2026-12-13T21:10:39.652Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
