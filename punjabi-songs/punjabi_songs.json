@@ -376,5 +376,23 @@
     "addedAt": "2026-12-13T21:10:32.988Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 23,
+    "name": "Jattwaad : Harf Cheema & Gurlez Akhtar Punjabi Songs",
+    "nameEn": "Jattwaad : Harf Cheema & Gurlez Akhtar Punjabi Songs",
+    "singer": "Punjabi Hit Song",
+    "singerEn": "Punjabi Hit Song",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "yW10irX4BDI",
+    "youtubeId": "yW10irX4BDI",
+    "embedUrl": "https://www.youtube.com/embed/yW10irX4BDI",
+    "originalUrl": "https://www.youtube.com/watch?v=yW10irX4BDI",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/yW10irX4BDI/hqdefault.jpg",
+    "addedAt": "2026-12-13T21:10:34.688Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
