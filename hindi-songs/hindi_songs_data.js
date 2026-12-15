@@ -3308,5 +3308,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-15T01:08:41.782Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 275,
+    "name": "Ikko Jehe Sajjan Adeeb & Mannat Noor",
+    "nameEn": "Ikko Jehe Sajjan Adeeb & Mannat Noor",
+    "singer": "G Guri",
+    "singerEn": "G Guri",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "M4kJQmEW-EQ",
+    "youtubeId": "M4kJQmEW-EQ",
+    "embedUrl": "https://www.youtube.com/embed/M4kJQmEW-EQ",
+    "originalUrl": "https://www.youtube.com/watch?v=M4kJQmEW-EQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/M4kJQmEW-EQ/hqdefault.jpg",
+    "addedAt": "2026-12-15T01:09:02.139Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
