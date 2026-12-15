@@ -3290,5 +3290,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-12T21:52:51.016Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 274,
+    "name": "Trending Viral Songs India 2026",
+    "nameEn": "Trending Viral Songs India 2026",
+    "singer": "Instagram Reels Viral Indian Songs 2026 (All In One)",
+    "singerEn": "Instagram Reels Viral Indian Songs 2026 (All In One)",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "FEfEK-yzaRc",
+    "youtubeId": "FEfEK-yzaRc",
+    "embedUrl": "https://www.youtube.com/embed/FEfEK-yzaRc",
+    "originalUrl": "https://www.youtube.com/watch?v=FEfEK-yzaRc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/FEfEK-yzaRc/hqdefault.jpg",
+    "addedAt": "2026-12-15T01:08:41.782Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
