@@ -352,5 +352,23 @@
     "addedAt": "2026-12-10T22:15:41.031Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 28,
+    "name": "8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
+    "nameEn": "8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
+    "singer": "Malang Title Track",
+    "singerEn": "Malang Title Track",
+    "category": "Chhath Puja Songs",
+    "tag": "Chhath Mahaparv",
+    "videoId": "jhuEYqXFJfo",
+    "youtubeId": "jhuEYqXFJfo",
+    "embedUrl": "https://www.youtube.com/embed/jhuEYqXFJfo",
+    "originalUrl": "https://www.youtube.com/watch?v=jhuEYqXFJfo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/jhuEYqXFJfo/hqdefault.jpg",
+    "addedAt": "2026-12-15T01:08:43.836Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
