@@ -448,5 +448,23 @@
     "addedAt": "2026-12-13T21:10:39.652Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 27,
+    "name": "GIPPY GREWAL | SIKANDAR | MAD MIX | JP47 | NEW PUNJABI SONG 2026",
+    "nameEn": "GIPPY GREWAL | SIKANDAR | MAD MIX | JP47 | NEW PUNJABI SONG 2026",
+    "singer": "TAAMA JAAMA",
+    "singerEn": "TAAMA JAAMA",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "HuDVJ7HvXsY",
+    "youtubeId": "HuDVJ7HvXsY",
+    "embedUrl": "https://www.youtube.com/embed/HuDVJ7HvXsY",
+    "originalUrl": "https://www.youtube.com/watch?v=HuDVJ7HvXsY",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/HuDVJ7HvXsY/hqdefault.jpg",
+    "addedAt": "2026-12-15T01:09:04.471Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
