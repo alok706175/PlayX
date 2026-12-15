@@ -466,5 +466,23 @@
     "addedAt": "2026-12-15T01:09:04.471Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 28,
+    "name": "AAKE MIL: JUSS",
+    "nameEn": "AAKE MIL: JUSS",
+    "singer": "MIXSINGH",
+    "singerEn": "MIXSINGH",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "o_D1WgbXrvE",
+    "youtubeId": "o_D1WgbXrvE",
+    "embedUrl": "https://www.youtube.com/embed/o_D1WgbXrvE",
+    "originalUrl": "https://www.youtube.com/watch?v=o_D1WgbXrvE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/o_D1WgbXrvE/hqdefault.jpg",
+    "addedAt": "2026-12-15T01:09:06.176Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
