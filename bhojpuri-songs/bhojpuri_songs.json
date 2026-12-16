@@ -1168,5 +1168,23 @@
     "addedAt": "2026-12-16T16:55:58.733Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 69,
+    "name": "MAST MAST",
+    "nameEn": "MAST MAST",
+    "singer": "LATEST BHOJPURI SONG 2026",
+    "singerEn": "LATEST BHOJPURI SONG 2026",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "5hb4cmSyF6s",
+    "youtubeId": "5hb4cmSyF6s",
+    "embedUrl": "https://www.youtube.com/embed/5hb4cmSyF6s",
+    "originalUrl": "https://www.youtube.com/watch?v=5hb4cmSyF6s",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/5hb4cmSyF6s/hqdefault.jpg",
+    "addedAt": "2026-12-16T16:56:01.158Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
