@@ -3344,5 +3344,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-16T02:06:20.356Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 277,
+    "name": "Songs to sing in a car 🚗❤️",
+    "nameEn": "Songs to sing in a car 🚗❤️",
+    "singer": "Best Bollywood Long Drive Songs Playlist",
+    "singerEn": "Best Bollywood Long Drive Songs Playlist",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "HeY6dcX0yNA",
+    "youtubeId": "HeY6dcX0yNA",
+    "embedUrl": "https://www.youtube.com/embed/HeY6dcX0yNA",
+    "originalUrl": "https://www.youtube.com/watch?v=HeY6dcX0yNA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/HeY6dcX0yNA/hqdefault.jpg",
+    "addedAt": "2026-12-16T16:55:43.751Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
