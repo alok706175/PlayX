@@ -484,5 +484,23 @@
     "addedAt": "2026-12-15T01:09:06.176Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 29,
+    "name": "NAAGMANI",
+    "nameEn": "NAAGMANI",
+    "singer": "KHAN BHAINI",
+    "singerEn": "KHAN BHAINI",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "rSo53kEP1FY",
+    "youtubeId": "rSo53kEP1FY",
+    "embedUrl": "https://www.youtube.com/embed/rSo53kEP1FY",
+    "originalUrl": "https://www.youtube.com/watch?v=rSo53kEP1FY",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/rSo53kEP1FY/hqdefault.jpg",
+    "addedAt": "2026-12-16T02:06:40.616Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
