@@ -556,5 +556,23 @@
     "addedAt": "2026-12-16T16:56:12.390Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 33,
+    "name": "IK DIN Sabba Ft Jasmeen Akhtar",
+    "nameEn": "IK DIN Sabba Ft Jasmeen Akhtar",
+    "singer": "Geet Goraya",
+    "singerEn": "Geet Goraya",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "oIiyfHQZCOQ",
+    "youtubeId": "oIiyfHQZCOQ",
+    "embedUrl": "https://www.youtube.com/embed/oIiyfHQZCOQ",
+    "originalUrl": "https://www.youtube.com/watch?v=oIiyfHQZCOQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/oIiyfHQZCOQ/hqdefault.jpg",
+    "addedAt": "2026-12-16T16:56:23.538Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
