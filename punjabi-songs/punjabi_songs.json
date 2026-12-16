@@ -520,5 +520,23 @@
     "addedAt": "2026-12-16T02:06:42.514Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 31,
+    "name": "Cheema Y Best Songs Playlist",
+    "nameEn": "Cheema Y Best Songs Playlist",
+    "singer": "Punjabi Hits 2026",
+    "singerEn": "Punjabi Hits 2026",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "LFpVqIlmn00",
+    "youtubeId": "LFpVqIlmn00",
+    "embedUrl": "https://www.youtube.com/embed/LFpVqIlmn00",
+    "originalUrl": "https://www.youtube.com/watch?v=LFpVqIlmn00",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/LFpVqIlmn00/hqdefault.jpg",
+    "addedAt": "2026-12-16T02:06:45.442Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
