@@ -3325,5 +3325,23 @@
     "addedAt": "2026-12-15T01:09:02.139Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 276,
+    "name": "Hits Of Atif Aslam",
+    "nameEn": "Hits Of Atif Aslam",
+    "singer": "Main Rang Sharbaton Ka",
+    "singerEn": "Main Rang Sharbaton Ka",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "lmNf98xcIPc",
+    "youtubeId": "lmNf98xcIPc",
+    "embedUrl": "https://www.youtube.com/embed/lmNf98xcIPc",
+    "originalUrl": "https://www.youtube.com/watch?v=lmNf98xcIPc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/lmNf98xcIPc/hqdefault.jpg",
+    "addedAt": "2026-12-16T02:06:20.356Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
