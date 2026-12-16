@@ -502,5 +502,23 @@
     "addedAt": "2026-12-16T02:06:40.616Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 30,
+    "name": "Patti Ton Patiala",
+    "nameEn": "Patti Ton Patiala",
+    "singer": "Harkirat Sangha",
+    "singerEn": "Harkirat Sangha",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "zFQFoeUifBc",
+    "youtubeId": "zFQFoeUifBc",
+    "embedUrl": "https://www.youtube.com/embed/zFQFoeUifBc",
+    "originalUrl": "https://www.youtube.com/watch?v=zFQFoeUifBc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/zFQFoeUifBc/hqdefault.jpg",
+    "addedAt": "2026-12-16T02:06:42.514Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
