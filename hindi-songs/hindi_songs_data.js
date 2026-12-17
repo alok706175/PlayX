@@ -3380,5 +3380,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-17T12:42:25.630Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 279,
+    "name": "New Song 2026",
+    "nameEn": "New Song 2026",
+    "singer": "Mujhe Barbaad Kar Dena",
+    "singerEn": "Mujhe Barbaad Kar Dena",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "XeDSXywPkEw",
+    "youtubeId": "XeDSXywPkEw",
+    "embedUrl": "https://www.youtube.com/embed/XeDSXywPkEw",
+    "originalUrl": "https://www.youtube.com/watch?v=XeDSXywPkEw",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/XeDSXywPkEw/hqdefault.jpg",
+    "addedAt": "2026-12-17T12:42:28.945Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
