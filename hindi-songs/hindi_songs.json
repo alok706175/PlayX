@@ -3361,5 +3361,23 @@
     "addedAt": "2026-12-16T16:55:43.751Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 278,
+    "name": "Saturday Night Party Mix 2026",
+    "nameEn": "Saturday Night Party Mix 2026",
+    "singer": "Bollywood Songs",
+    "singerEn": "Bollywood Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "FQIII37ONws",
+    "youtubeId": "FQIII37ONws",
+    "embedUrl": "https://www.youtube.com/embed/FQIII37ONws",
+    "originalUrl": "https://www.youtube.com/watch?v=FQIII37ONws",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/FQIII37ONws/hqdefault.jpg",
+    "addedAt": "2026-12-17T12:42:25.630Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
