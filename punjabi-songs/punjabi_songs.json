@@ -574,5 +574,23 @@
     "addedAt": "2026-12-16T16:56:23.538Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 34,
+    "name": "Regret Sidhu Moose Wala",
+    "nameEn": "Regret Sidhu Moose Wala",
+    "singer": "The Kidd",
+    "singerEn": "The Kidd",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "xgMGfOt7XhU",
+    "youtubeId": "xgMGfOt7XhU",
+    "embedUrl": "https://www.youtube.com/embed/xgMGfOt7XhU",
+    "originalUrl": "https://www.youtube.com/watch?v=xgMGfOt7XhU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/xgMGfOt7XhU/hqdefault.jpg",
+    "addedAt": "2026-12-17T12:42:40.242Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]

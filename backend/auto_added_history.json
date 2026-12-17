@@ -1,5 +1,26 @@
 [
   {
+    "id": 34,
+    "name": "Regret Sidhu Moose Wala",
+    "nameEn": "Regret Sidhu Moose Wala",
+    "singer": "The Kidd",
+    "singerEn": "The Kidd",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "xgMGfOt7XhU",
+    "youtubeId": "xgMGfOt7XhU",
+    "embedUrl": "https://www.youtube.com/embed/xgMGfOt7XhU",
+    "originalUrl": "https://www.youtube.com/watch?v=xgMGfOt7XhU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/xgMGfOt7XhU/hqdefault.jpg",
+    "addedAt": "2026-12-17T12:42:40.242Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "punjabi",
+    "categoryName": "Punjabi Songs",
+    "savedTo": "punjabi-songs/punjabi_songs.json"
+  },
+  {
     "id": 281,
     "name": "Co2",
     "nameEn": "Co2",
@@ -2077,26 +2098,5 @@
     "categoryKey": "hindi",
     "categoryName": "Hindi Songs",
     "savedTo": "hindi-songs/hindi_songs.json"
-  },
-  {
-    "id": 34,
-    "name": "कपड़ा स्टाइल बाजार वाला | #khesari Lal Yadav, Goldi Yadav| Ft. Akanksha Puri | Bhojpuri Song",
-    "nameEn": "कपड़ा स्टाइल बाजार वाला | #khesari Lal Yadav, Goldi Yadav| Ft. Akanksha Puri | Bhojpuri Song",
-    "singer": "#VIDEO",
-    "singerEn": "#VIDEO",
-    "category": "Bhojpuri Songs",
-    "tag": "Desi Hits",
-    "videoId": "RgpR9UsZv-s",
-    "youtubeId": "RgpR9UsZv-s",
-    "embedUrl": "https://www.youtube.com/embed/RgpR9UsZv-s",
-    "originalUrl": "https://www.youtube.com/watch?v=RgpR9UsZv-s",
-    "duration": "--:--",
-    "thumbnail": "https://i.ytimg.com/vi/RgpR9UsZv-s/hqdefault.jpg",
-    "addedAt": "2026-11-26T16:40:52.934Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "bhojpuri",
-    "categoryName": "Bhojpuri Songs",
-    "savedTo": "bhojpuri-songs/bhojpuri_songs.json"
   }
 ]
