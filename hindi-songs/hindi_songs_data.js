@@ -3416,5 +3416,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-17T12:42:31.515Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 281,
+    "name": "Co2",
+    "nameEn": "Co2",
+    "singer": "Prateek Kuhad",
+    "singerEn": "Prateek Kuhad",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "U2SVCCENLjE",
+    "youtubeId": "U2SVCCENLjE",
+    "embedUrl": "https://www.youtube.com/embed/U2SVCCENLjE",
+    "originalUrl": "https://www.youtube.com/watch?v=U2SVCCENLjE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/U2SVCCENLjE/hqdefault.jpg",
+    "addedAt": "2026-12-17T12:42:34.526Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
