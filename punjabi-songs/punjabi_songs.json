@@ -592,5 +592,23 @@
     "addedAt": "2026-12-17T12:42:40.242Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 35,
+    "name": "Mahol Pardeep Sran",
+    "nameEn": "Mahol Pardeep Sran",
+    "singer": "Arsh Sidhu",
+    "singerEn": "Arsh Sidhu",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "3xDL5130W04",
+    "youtubeId": "3xDL5130W04",
+    "embedUrl": "https://www.youtube.com/embed/3xDL5130W04",
+    "originalUrl": "https://www.youtube.com/watch?v=3xDL5130W04",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/3xDL5130W04/hqdefault.jpg",
+    "addedAt": "2026-12-18T12:20:08.820Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]

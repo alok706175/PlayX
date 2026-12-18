@@ -1,5 +1,26 @@
 [
   {
+    "id": 35,
+    "name": "Mahol Pardeep Sran",
+    "nameEn": "Mahol Pardeep Sran",
+    "singer": "Arsh Sidhu",
+    "singerEn": "Arsh Sidhu",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "3xDL5130W04",
+    "youtubeId": "3xDL5130W04",
+    "embedUrl": "https://www.youtube.com/embed/3xDL5130W04",
+    "originalUrl": "https://www.youtube.com/watch?v=3xDL5130W04",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/3xDL5130W04/hqdefault.jpg",
+    "addedAt": "2026-12-18T12:20:08.820Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "punjabi",
+    "categoryName": "Punjabi Songs",
+    "savedTo": "punjabi-songs/punjabi_songs.json"
+  },
+  {
     "id": 72,
     "name": "#Video",
     "nameEn": "#Video",
@@ -2077,26 +2098,5 @@
     "categoryKey": "hindi",
     "categoryName": "Hindi Songs",
     "savedTo": "hindi-songs/hindi_songs.json"
-  },
-  {
-    "id": 8,
-    "name": "New Punjabi Songs 2026",
-    "nameEn": "New Punjabi Songs 2026",
-    "singer": "Unbreakable",
-    "singerEn": "Unbreakable",
-    "category": "Punjabi Songs",
-    "tag": "Bhangra Beats",
-    "videoId": "d7uq7Jr35f0",
-    "youtubeId": "d7uq7Jr35f0",
-    "embedUrl": "https://www.youtube.com/embed/d7uq7Jr35f0",
-    "originalUrl": "https://www.youtube.com/watch?v=d7uq7Jr35f0",
-    "duration": "--:--",
-    "thumbnail": "https://i.ytimg.com/vi/d7uq7Jr35f0/hqdefault.jpg",
-    "addedAt": "2026-11-27T16:26:25.416Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "punjabi",
-    "categoryName": "Punjabi Songs",
-    "savedTo": "punjabi-songs/punjabi_songs.json"
   }
 ]
