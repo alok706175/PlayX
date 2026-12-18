@@ -3433,5 +3433,23 @@
     "addedAt": "2026-12-17T12:42:34.526Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 282,
+    "name": "All Instagram Trending Songs",
+    "nameEn": "All Instagram Trending Songs",
+    "singer": "Barsaat, Bairan,Sahiba,Ishq,Arz Kiya Hai and more Viral Song Playlist",
+    "singerEn": "Barsaat, Bairan,Sahiba,Ishq,Arz Kiya Hai and more Viral Song Playlist",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "VDVSGG21Xic",
+    "youtubeId": "VDVSGG21Xic",
+    "embedUrl": "https://www.youtube.com/embed/VDVSGG21Xic",
+    "originalUrl": "https://www.youtube.com/watch?v=VDVSGG21Xic",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/VDVSGG21Xic/hqdefault.jpg",
+    "addedAt": "2026-12-18T12:19:51.890Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
