@@ -664,5 +664,23 @@
     "addedAt": "2026-12-19T11:44:32.085Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 39,
+    "name": "ELECTION",
+    "nameEn": "ELECTION",
+    "singer": "Shree Brar",
+    "singerEn": "Shree Brar",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "u1C3tCqIZvg",
+    "youtubeId": "u1C3tCqIZvg",
+    "embedUrl": "https://www.youtube.com/embed/u1C3tCqIZvg",
+    "originalUrl": "https://www.youtube.com/watch?v=u1C3tCqIZvg",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/u1C3tCqIZvg/hqdefault.jpg",
+    "addedAt": "2026-12-19T11:44:33.827Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
