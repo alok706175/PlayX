@@ -610,5 +610,23 @@
     "addedAt": "2026-12-18T12:20:08.820Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 36,
+    "name": "Who’s Like Me Zafar ft. Gurlej Akhtar",
+    "nameEn": "Who’s Like Me Zafar ft. Gurlej Akhtar",
+    "singer": "New Punjabi Song 2026 #latestpunjabisongs",
+    "singerEn": "New Punjabi Song 2026 #latestpunjabisongs",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "nCuwga_V7IU",
+    "youtubeId": "nCuwga_V7IU",
+    "embedUrl": "https://www.youtube.com/embed/nCuwga_V7IU",
+    "originalUrl": "https://www.youtube.com/watch?v=nCuwga_V7IU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/nCuwga_V7IU/hqdefault.jpg",
+    "addedAt": "2026-12-19T11:44:28.434Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
