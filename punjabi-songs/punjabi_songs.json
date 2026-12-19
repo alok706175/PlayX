@@ -628,5 +628,23 @@
     "addedAt": "2026-12-19T11:44:28.434Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 37,
+    "name": "Straight Up (Music Video) Karan Aujla",
+    "nameEn": "Straight Up (Music Video) Karan Aujla",
+    "singer": "Mxrci",
+    "singerEn": "Mxrci",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "78iVnV4HU9Y",
+    "youtubeId": "78iVnV4HU9Y",
+    "embedUrl": "https://www.youtube.com/embed/78iVnV4HU9Y",
+    "originalUrl": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
+    "addedAt": "2026-12-19T11:44:30.533Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
