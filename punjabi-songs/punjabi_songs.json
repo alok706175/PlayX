@@ -646,5 +646,23 @@
     "addedAt": "2026-12-19T11:44:30.533Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 38,
+    "name": "Off Roading l Khan Bhaini l Guri Nimana",
+    "nameEn": "Off Roading l Khan Bhaini l Guri Nimana",
+    "singer": "Sam Malhi",
+    "singerEn": "Sam Malhi",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "esvYXzouaoU",
+    "youtubeId": "esvYXzouaoU",
+    "embedUrl": "https://www.youtube.com/embed/esvYXzouaoU",
+    "originalUrl": "https://www.youtube.com/watch?v=esvYXzouaoU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/esvYXzouaoU/hqdefault.jpg",
+    "addedAt": "2026-12-19T11:44:32.085Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
