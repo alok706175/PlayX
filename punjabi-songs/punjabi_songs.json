@@ -682,5 +682,23 @@
     "addedAt": "2026-12-19T11:44:33.827Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 40,
+    "name": "At Peace Karan Aujla",
+    "nameEn": "At Peace Karan Aujla",
+    "singer": "Latest Punjabi Songs 2025",
+    "singerEn": "Latest Punjabi Songs 2025",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "jVVwYXV22zg",
+    "youtubeId": "jVVwYXV22zg",
+    "embedUrl": "https://www.youtube.com/embed/jVVwYXV22zg",
+    "originalUrl": "https://www.youtube.com/watch?v=jVVwYXV22zg",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/jVVwYXV22zg/hqdefault.jpg",
+    "addedAt": "2026-12-19T11:44:35.712Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
