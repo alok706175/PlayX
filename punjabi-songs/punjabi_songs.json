@@ -718,5 +718,23 @@
     "addedAt": "2026-12-20T11:52:12.593Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 42,
+    "name": "GANDASI | Latest Punjabi Songs 2026",
+    "nameEn": "GANDASI | Latest Punjabi Songs 2026",
+    "singer": "Babbu Maan",
+    "singerEn": "Babbu Maan",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "qD0pne6-vdE",
+    "youtubeId": "qD0pne6-vdE",
+    "embedUrl": "https://www.youtube.com/embed/qD0pne6-vdE",
+    "originalUrl": "https://www.youtube.com/watch?v=qD0pne6-vdE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/qD0pne6-vdE/hqdefault.jpg",
+    "addedAt": "2026-12-20T11:52:16.301Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
