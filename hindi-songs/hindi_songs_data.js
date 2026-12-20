@@ -3452,5 +3452,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-18T12:19:51.890Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 283,
+    "name": "STT- Navaan Sandhu",
+    "nameEn": "STT- Navaan Sandhu",
+    "singer": "Bajwa",
+    "singerEn": "Bajwa",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "4ZZ5oRgF5qw",
+    "youtubeId": "4ZZ5oRgF5qw",
+    "embedUrl": "https://www.youtube.com/embed/4ZZ5oRgF5qw",
+    "originalUrl": "https://www.youtube.com/watch?v=4ZZ5oRgF5qw",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/4ZZ5oRgF5qw/hqdefault.jpg",
+    "addedAt": "2026-12-20T11:52:14.368Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
