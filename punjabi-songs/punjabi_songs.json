@@ -700,5 +700,23 @@
     "addedAt": "2026-12-19T11:44:35.712Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 41,
+    "name": "5-7 (Music Video) Karan Aujla",
+    "nameEn": "5-7 (Music Video) Karan Aujla",
+    "singer": "Mxrci",
+    "singerEn": "Mxrci",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "x9RC77Oc-0Q",
+    "youtubeId": "x9RC77Oc-0Q",
+    "embedUrl": "https://www.youtube.com/embed/x9RC77Oc-0Q",
+    "originalUrl": "https://www.youtube.com/watch?v=x9RC77Oc-0Q",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/x9RC77Oc-0Q/hqdefault.jpg",
+    "addedAt": "2026-12-20T11:52:12.593Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
