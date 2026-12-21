@@ -3487,5 +3487,23 @@
     "addedAt": "2026-12-20T11:52:25.250Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 285,
+    "name": "Beautiful Love Mashup",
+    "nameEn": "Beautiful Love Mashup",
+    "singer": "Romantic Songs",
+    "singerEn": "Romantic Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "dSLQhUWtDWI",
+    "youtubeId": "dSLQhUWtDWI",
+    "embedUrl": "https://www.youtube.com/embed/dSLQhUWtDWI",
+    "originalUrl": "https://www.youtube.com/watch?v=dSLQhUWtDWI",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/dSLQhUWtDWI/hqdefault.jpg",
+    "addedAt": "2026-12-21T14:43:37.236Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
