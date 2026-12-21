@@ -124,5 +124,23 @@
     "addedAt": "2026-12-21T14:44:17.005Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 8,
+    "name": "2026 SuperHit Haryanvi DJ Songs",
+    "nameEn": "2026 SuperHit Haryanvi DJ Songs",
+    "singer": "Sapna Chaudhary",
+    "singerEn": "Sapna Chaudhary",
+    "category": "Haryanvi Songs",
+    "tag": "DJ Hits",
+    "videoId": "ssIJSrQWPMM",
+    "youtubeId": "ssIJSrQWPMM",
+    "embedUrl": "https://www.youtube.com/embed/ssIJSrQWPMM",
+    "originalUrl": "https://www.youtube.com/watch?v=ssIJSrQWPMM",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ssIJSrQWPMM/hqdefault.jpg",
+    "addedAt": "2026-12-21T14:44:19.212Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]

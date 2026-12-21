@@ -1,5 +1,26 @@
 [
   {
+    "id": 8,
+    "name": "2026 SuperHit Haryanvi DJ Songs",
+    "nameEn": "2026 SuperHit Haryanvi DJ Songs",
+    "singer": "Sapna Chaudhary",
+    "singerEn": "Sapna Chaudhary",
+    "category": "Haryanvi Songs",
+    "tag": "DJ Hits",
+    "videoId": "ssIJSrQWPMM",
+    "youtubeId": "ssIJSrQWPMM",
+    "embedUrl": "https://www.youtube.com/embed/ssIJSrQWPMM",
+    "originalUrl": "https://www.youtube.com/watch?v=ssIJSrQWPMM",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ssIJSrQWPMM/hqdefault.jpg",
+    "addedAt": "2026-12-21T14:44:19.212Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "haryanvi",
+    "categoryName": "Haryanvi Songs",
+    "savedTo": "haryanvi-songs/haryanvi_songs.json"
+  },
+  {
     "id": 7,
     "name": "Hopeless Amanraj Gill",
     "nameEn": "Hopeless Amanraj Gill",
@@ -2077,26 +2098,5 @@
     "categoryKey": "hindi",
     "categoryName": "Hindi Songs",
     "savedTo": "hindi-songs/hindi_songs.json"
-  },
-  {
-    "id": 11,
-    "name": "SNAKE Cheema Y",
-    "nameEn": "SNAKE Cheema Y",
-    "singer": "Gur Sidhu",
-    "singerEn": "Gur Sidhu",
-    "category": "Punjabi Songs",
-    "tag": "Bhangra Beats",
-    "videoId": "Il4vvuBF5DI",
-    "youtubeId": "Il4vvuBF5DI",
-    "embedUrl": "https://www.youtube.com/embed/Il4vvuBF5DI",
-    "originalUrl": "https://www.youtube.com/watch?v=Il4vvuBF5DI",
-    "duration": "--:--",
-    "thumbnail": "https://i.ytimg.com/vi/Il4vvuBF5DI/hqdefault.jpg",
-    "addedAt": "2026-11-30T18:50:32.037Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "punjabi",
-    "categoryName": "Punjabi Songs",
-    "savedTo": "punjabi-songs/punjabi_songs.json"
   }
 ]
