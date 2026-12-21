@@ -106,5 +106,23 @@
     "addedAt": "2026-12-20T11:52:26.961Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 7,
+    "name": "Hopeless Amanraj Gill",
+    "nameEn": "Hopeless Amanraj Gill",
+    "singer": "Prem Lata",
+    "singerEn": "Prem Lata",
+    "category": "Haryanvi Songs",
+    "tag": "DJ Hits",
+    "videoId": "XcJVcyZ2vwE",
+    "youtubeId": "XcJVcyZ2vwE",
+    "embedUrl": "https://www.youtube.com/embed/XcJVcyZ2vwE",
+    "originalUrl": "https://www.youtube.com/watch?v=XcJVcyZ2vwE",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/XcJVcyZ2vwE/hqdefault.jpg",
+    "addedAt": "2026-12-21T14:44:17.005Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
