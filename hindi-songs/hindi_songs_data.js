@@ -3506,5 +3506,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-21T14:43:37.236Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 286,
+    "name": "Tere Layi  | Juke Dock",
+    "nameEn": "Tere Layi  | Juke Dock",
+    "singer": "Nirvair Pannu",
+    "singerEn": "Nirvair Pannu",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "Fwua-9mhqhI",
+    "youtubeId": "Fwua-9mhqhI",
+    "embedUrl": "https://www.youtube.com/embed/Fwua-9mhqhI",
+    "originalUrl": "https://www.youtube.com/watch?v=Fwua-9mhqhI",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Fwua-9mhqhI/hqdefault.jpg",
+    "addedAt": "2026-12-21T14:44:05.230Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
