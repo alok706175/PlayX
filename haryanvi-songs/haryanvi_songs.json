@@ -160,5 +160,23 @@
     "addedAt": "2026-12-22T13:46:17.015Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 10,
+    "name": "Jale 2",
+    "nameEn": "Jale 2",
+    "singer": "Sapna Choudhary,Aman Jaji,Sahil Sandhu",
+    "singerEn": "Sapna Choudhary,Aman Jaji,Sahil Sandhu",
+    "category": "Haryanvi Songs",
+    "tag": "DJ Hits",
+    "videoId": "zFvLoiq58Nk",
+    "youtubeId": "zFvLoiq58Nk",
+    "embedUrl": "https://www.youtube.com/embed/zFvLoiq58Nk",
+    "originalUrl": "https://www.youtube.com/watch?v=zFvLoiq58Nk",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/zFvLoiq58Nk/hqdefault.jpg",
+    "addedAt": "2026-12-23T13:27:43.871Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
