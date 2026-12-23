@@ -736,5 +736,23 @@
     "addedAt": "2026-12-20T11:52:16.301Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 43,
+    "name": "PHANTOM FERRARI (MUSIC VIDEO) | Intense | New Punjabi Song 2026",
+    "nameEn": "PHANTOM FERRARI (MUSIC VIDEO) | Intense | New Punjabi Song 2026",
+    "singer": "SIDHU MOOSE WALA",
+    "singerEn": "SIDHU MOOSE WALA",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "Dog4cKZ-EXc",
+    "youtubeId": "Dog4cKZ-EXc",
+    "embedUrl": "https://www.youtube.com/embed/Dog4cKZ-EXc",
+    "originalUrl": "https://www.youtube.com/watch?v=Dog4cKZ-EXc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Dog4cKZ-EXc/hqdefault.jpg",
+    "addedAt": "2026-12-23T13:27:34.817Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
