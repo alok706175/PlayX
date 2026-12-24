@@ -3560,5 +3560,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-24T13:34:07.905Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 289,
+    "name": "Iconic Hooksteps",
+    "nameEn": "Iconic Hooksteps",
+    "singer": "Unforgettable Dance Songs",
+    "singerEn": "Unforgettable Dance Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "-__dfLtV8Oo",
+    "youtubeId": "-__dfLtV8Oo",
+    "embedUrl": "https://www.youtube.com/embed/-__dfLtV8Oo",
+    "originalUrl": "https://www.youtube.com/watch?v=-__dfLtV8Oo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/-__dfLtV8Oo/hqdefault.jpg",
+    "addedAt": "2026-12-24T13:34:20.287Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
