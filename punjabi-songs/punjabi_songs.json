@@ -754,5 +754,23 @@
     "addedAt": "2026-12-23T13:27:34.817Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 44,
+    "name": "SHONK (Full Video)",
+    "nameEn": "SHONK (Full Video)",
+    "singer": "SAJJAN ADEEB",
+    "singerEn": "SAJJAN ADEEB",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "DPGxgn-MDrA",
+    "youtubeId": "DPGxgn-MDrA",
+    "embedUrl": "https://www.youtube.com/embed/DPGxgn-MDrA",
+    "originalUrl": "https://www.youtube.com/watch?v=DPGxgn-MDrA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/DPGxgn-MDrA/hqdefault.jpg",
+    "addedAt": "2026-12-24T13:34:32.180Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
