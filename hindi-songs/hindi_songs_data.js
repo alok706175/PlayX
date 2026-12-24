@@ -3578,5 +3578,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-24T13:34:20.287Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 290,
+    "name": "Aaye Ho Meri Zindagi Mein",
+    "nameEn": "Aaye Ho Meri Zindagi Mein",
+    "singer": "Udit Narayan",
+    "singerEn": "Udit Narayan",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "ixCnsZswdpU",
+    "youtubeId": "ixCnsZswdpU",
+    "embedUrl": "https://www.youtube.com/embed/ixCnsZswdpU",
+    "originalUrl": "https://www.youtube.com/watch?v=ixCnsZswdpU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ixCnsZswdpU/hqdefault.jpg",
+    "addedAt": "2026-12-24T13:34:23.324Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
