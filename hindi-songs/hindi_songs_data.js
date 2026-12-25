@@ -3614,5 +3614,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-25T13:24:59.403Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 292,
+    "name": "Hindi Love Songs ❤️ Evergreen Romantic Songs",
+    "nameEn": "Hindi Love Songs ❤️ Evergreen Romantic Songs",
+    "singer": "Best Bollywood Love Songs",
+    "singerEn": "Best Bollywood Love Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "2ZguWTdfhso",
+    "youtubeId": "2ZguWTdfhso",
+    "embedUrl": "https://www.youtube.com/embed/2ZguWTdfhso",
+    "originalUrl": "https://www.youtube.com/watch?v=2ZguWTdfhso",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/2ZguWTdfhso/hqdefault.jpg",
+    "addedAt": "2026-12-25T13:25:02.712Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
