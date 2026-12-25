@@ -3632,5 +3632,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-25T13:25:02.712Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 293,
+    "name": "Baaghi 4: Guzaara 8K Video Song",
+    "nameEn": "Baaghi 4: Guzaara 8K Video Song",
+    "singer": "Tiger Shroff,Harnaaz| Josh Brar,Parampara,Kumaar|Sajid N,A. Harsha",
+    "singerEn": "Tiger Shroff,Harnaaz| Josh Brar,Parampara,Kumaar|Sajid N,A. Harsha",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "m0lgf9hx-Wk",
+    "youtubeId": "m0lgf9hx-Wk",
+    "embedUrl": "https://www.youtube.com/embed/m0lgf9hx-Wk",
+    "originalUrl": "https://www.youtube.com/watch?v=m0lgf9hx-Wk",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/m0lgf9hx-Wk/hqdefault.jpg",
+    "addedAt": "2026-12-25T13:25:07.462Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
