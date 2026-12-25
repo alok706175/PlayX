@@ -1330,5 +1330,23 @@
     "addedAt": "2026-12-24T13:34:27.820Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 78,
+    "name": "तोहर गुलामी ना सहब | Tohar Gulami Na Sahab | @MrVishnurajFun | @vishnurajfun | Bhojpuri",
+    "nameEn": "तोहर गुलामी ना सहब | Tohar Gulami Na Sahab | @MrVishnurajFun | @vishnurajfun | Bhojpuri",
+    "singer": "#VIDEO",
+    "singerEn": "#VIDEO",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "RJZZBZeEUgo",
+    "youtubeId": "RJZZBZeEUgo",
+    "embedUrl": "https://www.youtube.com/embed/RJZZBZeEUgo",
+    "originalUrl": "https://www.youtube.com/watch?v=RJZZBZeEUgo",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/RJZZBZeEUgo/hqdefault.jpg",
+    "addedAt": "2026-12-25T13:25:16.724Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
