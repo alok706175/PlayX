@@ -1348,5 +1348,23 @@
     "addedAt": "2026-12-25T13:25:16.724Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 79,
+    "name": "करेलु कजरा करिए",
+    "nameEn": "करेलु कजरा करिए",
+    "singer": "Karelu Kajra Kariye",
+    "singerEn": "Karelu Kajra Kariye",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "pnMNYd-XzkA",
+    "youtubeId": "pnMNYd-XzkA",
+    "embedUrl": "https://www.youtube.com/embed/pnMNYd-XzkA",
+    "originalUrl": "https://www.youtube.com/watch?v=pnMNYd-XzkA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/pnMNYd-XzkA/hqdefault.jpg",
+    "addedAt": "2026-12-25T13:25:19.253Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
