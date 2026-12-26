@@ -1366,5 +1366,23 @@
     "addedAt": "2026-12-25T13:25:19.253Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 80,
+    "name": "Kamar Me Dagi",
+    "nameEn": "Kamar Me Dagi",
+    "singer": "#Khesari Lal Yadav & Shilpi Raj",
+    "singerEn": "#Khesari Lal Yadav & Shilpi Raj",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "pqWcMbtoHNQ",
+    "youtubeId": "pqWcMbtoHNQ",
+    "embedUrl": "https://www.youtube.com/embed/pqWcMbtoHNQ",
+    "originalUrl": "https://www.youtube.com/watch?v=pqWcMbtoHNQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/pqWcMbtoHNQ/hqdefault.jpg",
+    "addedAt": "2026-12-26T12:43:23.493Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
