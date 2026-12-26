@@ -1384,5 +1384,23 @@
     "addedAt": "2026-12-26T12:43:23.493Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 81,
+    "name": "Teaser",
+    "nameEn": "Teaser",
+    "singer": "Power Star #Pawan Singh",
+    "singerEn": "Power Star #Pawan Singh",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "cWUclp3PixA",
+    "youtubeId": "cWUclp3PixA",
+    "embedUrl": "https://www.youtube.com/embed/cWUclp3PixA",
+    "originalUrl": "https://www.youtube.com/watch?v=cWUclp3PixA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/cWUclp3PixA/hqdefault.jpg",
+    "addedAt": "2026-12-26T12:43:25.788Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
