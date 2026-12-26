@@ -3667,5 +3667,23 @@
     "addedAt": "2026-12-26T12:43:15.798Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 295,
+    "name": "The Ba***ds Of Bollywood: Ghafoor (Song)",
+    "nameEn": "The Ba***ds Of Bollywood: Ghafoor (Song)",
+    "singer": "Aryan K",
+    "singerEn": "Aryan K",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "WsllF4THOYk",
+    "youtubeId": "WsllF4THOYk",
+    "embedUrl": "https://www.youtube.com/embed/WsllF4THOYk",
+    "originalUrl": "https://www.youtube.com/watch?v=WsllF4THOYk",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/WsllF4THOYk/hqdefault.jpg",
+    "addedAt": "2026-12-26T12:43:17.822Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
