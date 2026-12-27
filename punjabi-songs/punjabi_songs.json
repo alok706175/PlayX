@@ -772,5 +772,23 @@
     "addedAt": "2026-12-24T13:34:32.180Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 45,
+    "name": "Dumalla",
+    "nameEn": "Dumalla",
+    "singer": "Garry Sandhu feat. Raja Kang",
+    "singerEn": "Garry Sandhu feat. Raja Kang",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "hhiOpJED_Uc",
+    "youtubeId": "hhiOpJED_Uc",
+    "embedUrl": "https://www.youtube.com/embed/hhiOpJED_Uc",
+    "originalUrl": "https://www.youtube.com/watch?v=hhiOpJED_Uc",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/hhiOpJED_Uc/hqdefault.jpg",
+    "addedAt": "2026-12-27T12:55:11.781Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
