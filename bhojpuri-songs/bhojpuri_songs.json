@@ -1420,5 +1420,23 @@
     "addedAt": "2026-12-27T12:55:02.901Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 83,
+    "name": "#VIDEO",
+    "nameEn": "#VIDEO",
+    "singer": "बियर के बोतल",
+    "singerEn": "बियर के बोतल",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "oP6HMRWk7io",
+    "youtubeId": "oP6HMRWk7io",
+    "embedUrl": "https://www.youtube.com/embed/oP6HMRWk7io",
+    "originalUrl": "https://www.youtube.com/watch?v=oP6HMRWk7io",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/oP6HMRWk7io/hqdefault.jpg",
+    "addedAt": "2026-12-27T12:55:09.659Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
