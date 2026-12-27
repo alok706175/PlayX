@@ -3686,5 +3686,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-26T12:43:17.822Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 296,
+    "name": "Kamariya Me Sui Raja Ji | Feat. Sona Pandey | #Amit Patel, #Srishti Bharti New Song 2027",
+    "nameEn": "Kamariya Me Sui Raja Ji | Feat. Sona Pandey | #Amit Patel, #Srishti Bharti New Song 2027",
+    "singer": "#Video",
+    "singerEn": "#Video",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "E8WutzccwbU",
+    "youtubeId": "E8WutzccwbU",
+    "embedUrl": "https://www.youtube.com/embed/E8WutzccwbU",
+    "originalUrl": "https://www.youtube.com/watch?v=E8WutzccwbU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/E8WutzccwbU/hqdefault.jpg",
+    "addedAt": "2026-12-27T12:55:06.919Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
