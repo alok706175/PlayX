@@ -790,5 +790,23 @@
     "addedAt": "2026-12-27T12:55:11.781Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 46,
+    "name": "Ashke (Music Video) Karan Aujla",
+    "nameEn": "Ashke (Music Video) Karan Aujla",
+    "singer": "Mxrci",
+    "singerEn": "Mxrci",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "Pd1yGW_g2T8",
+    "youtubeId": "Pd1yGW_g2T8",
+    "embedUrl": "https://www.youtube.com/embed/Pd1yGW_g2T8",
+    "originalUrl": "https://www.youtube.com/watch?v=Pd1yGW_g2T8",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Pd1yGW_g2T8/hqdefault.jpg",
+    "addedAt": "2026-12-27T12:55:13.412Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
