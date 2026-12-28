@@ -3722,5 +3722,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-28T15:59:32.735Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 298,
+    "name": "Bahli Sohni (8K Video): Baaghi 4 |Tiger S,Harnaaz |Badshah,Mani,Nikhita |Farah K,Sajid N,A. Harsha",
+    "nameEn": "Bahli Sohni (8K Video): Baaghi 4 |Tiger S,Harnaaz |Badshah,Mani,Nikhita |Farah K,Sajid N,A. Harsha",
+    "singer": "T-Series",
+    "singerEn": "T-Series",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "i2jM3fW7shs",
+    "youtubeId": "i2jM3fW7shs",
+    "embedUrl": "https://www.youtube.com/embed/i2jM3fW7shs",
+    "originalUrl": "https://www.youtube.com/watch?v=i2jM3fW7shs",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/i2jM3fW7shs/hqdefault.jpg",
+    "addedAt": "2026-12-28T15:59:40.273Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
