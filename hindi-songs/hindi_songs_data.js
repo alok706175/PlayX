@@ -3704,5 +3704,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-27T12:55:06.919Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 297,
+    "name": "Bollywood 90s Romantic Songs",
+    "nameEn": "Bollywood 90s Romantic Songs",
+    "singer": "90s Hits Hindi Songs",
+    "singerEn": "90s Hits Hindi Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "cAaLRpj2JqQ",
+    "youtubeId": "cAaLRpj2JqQ",
+    "embedUrl": "https://www.youtube.com/embed/cAaLRpj2JqQ",
+    "originalUrl": "https://www.youtube.com/watch?v=cAaLRpj2JqQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/cAaLRpj2JqQ/hqdefault.jpg",
+    "addedAt": "2026-12-28T15:59:32.735Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
