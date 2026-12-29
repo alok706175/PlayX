@@ -1492,5 +1492,23 @@
     "addedAt": "2026-12-28T15:59:47.314Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 87,
+    "name": "Ae Raja | #Akanksha Puri | Shivani Singh | Bhojpuri Song",
+    "nameEn": "Ae Raja | #Akanksha Puri | Shivani Singh | Bhojpuri Song",
+    "singer": "#Video | Power Star #Pawan Singh | ए राजा",
+    "singerEn": "#Video | Power Star #Pawan Singh | ए राजा",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "KARbWTKTg2Q",
+    "youtubeId": "KARbWTKTg2Q",
+    "embedUrl": "https://www.youtube.com/embed/KARbWTKTg2Q",
+    "originalUrl": "https://www.youtube.com/watch?v=KARbWTKTg2Q",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/KARbWTKTg2Q/hqdefault.jpg",
+    "addedAt": "2026-12-29T14:47:57.155Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
