@@ -1510,5 +1510,23 @@
     "addedAt": "2026-12-29T14:47:57.155Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 88,
+    "name": "Raate Diya Butake",
+    "nameEn": "Raate Diya Butake",
+    "singer": "Full Song",
+    "singerEn": "Full Song",
+    "category": "Bhojpuri Songs",
+    "tag": "Desi Hits",
+    "videoId": "3f9QLyW-XuQ",
+    "youtubeId": "3f9QLyW-XuQ",
+    "embedUrl": "https://www.youtube.com/embed/3f9QLyW-XuQ",
+    "originalUrl": "https://www.youtube.com/watch?v=3f9QLyW-XuQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/3f9QLyW-XuQ/hqdefault.jpg",
+    "addedAt": "2026-12-29T14:47:59.703Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
