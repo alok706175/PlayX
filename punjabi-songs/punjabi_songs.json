@@ -826,5 +826,23 @@
     "addedAt": "2026-12-29T14:48:03.617Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 48,
+    "name": "Jawani",
+    "nameEn": "Jawani",
+    "singer": "Amrinder Gill",
+    "singerEn": "Amrinder Gill",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "k71nVaCh31U",
+    "youtubeId": "k71nVaCh31U",
+    "embedUrl": "https://www.youtube.com/embed/k71nVaCh31U",
+    "originalUrl": "https://www.youtube.com/watch?v=k71nVaCh31U",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/k71nVaCh31U/hqdefault.jpg",
+    "addedAt": "2026-12-29T14:48:06.116Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
