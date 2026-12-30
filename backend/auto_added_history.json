@@ -1,5 +1,26 @@
 [
   {
+    "id": 300,
+    "name": "New Year 2027 Party Hits",
+    "nameEn": "New Year 2027 Party Hits",
+    "singer": "Non Stop Dance Songs",
+    "singerEn": "Non Stop Dance Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "1DM0EKCqIl8",
+    "youtubeId": "1DM0EKCqIl8",
+    "embedUrl": "https://www.youtube.com/embed/1DM0EKCqIl8",
+    "originalUrl": "https://www.youtube.com/watch?v=1DM0EKCqIl8",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/1DM0EKCqIl8/hqdefault.jpg",
+    "addedAt": "2026-12-30T13:55:25.373Z",
+    "status": "approved",
+    "source": "youtube",
+    "categoryKey": "hindi",
+    "categoryName": "Hindi Songs",
+    "savedTo": "hindi-songs/hindi_songs.json"
+  },
+  {
     "id": 48,
     "name": "Jawani",
     "nameEn": "Jawani",
@@ -2077,26 +2098,5 @@
     "categoryKey": "punjabi",
     "categoryName": "Punjabi Songs",
     "savedTo": "punjabi-songs/punjabi_songs.json"
-  },
-  {
-    "id": 63,
-    "name": "#Video",
-    "nameEn": "#Video",
-    "singer": "#Pawan Singh",
-    "singerEn": "#Pawan Singh",
-    "category": "Bhojpuri Songs",
-    "tag": "Desi Hits",
-    "videoId": "rp8uWQqv7ZY",
-    "youtubeId": "rp8uWQqv7ZY",
-    "embedUrl": "https://www.youtube.com/embed/rp8uWQqv7ZY",
-    "originalUrl": "https://www.youtube.com/watch?v=rp8uWQqv7ZY",
-    "duration": "--:--",
-    "thumbnail": "https://i.ytimg.com/vi/rp8uWQqv7ZY/hqdefault.jpg",
-    "addedAt": "2026-12-09T20:21:58.248Z",
-    "status": "approved",
-    "source": "youtube",
-    "categoryKey": "bhojpuri",
-    "categoryName": "Bhojpuri Songs",
-    "savedTo": "bhojpuri-songs/bhojpuri_songs.json"
   }
 ]

@@ -3757,5 +3757,23 @@
     "addedAt": "2026-12-29T14:47:51.802Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 300,
+    "name": "New Year 2027 Party Hits",
+    "nameEn": "New Year 2027 Party Hits",
+    "singer": "Non Stop Dance Songs",
+    "singerEn": "Non Stop Dance Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "1DM0EKCqIl8",
+    "youtubeId": "1DM0EKCqIl8",
+    "embedUrl": "https://www.youtube.com/embed/1DM0EKCqIl8",
+    "originalUrl": "https://www.youtube.com/watch?v=1DM0EKCqIl8",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/1DM0EKCqIl8/hqdefault.jpg",
+    "addedAt": "2026-12-30T13:55:25.373Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
