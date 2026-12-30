@@ -844,5 +844,23 @@
     "addedAt": "2026-12-29T14:48:06.116Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 49,
+    "name": "Mankirt Aulakh | Gurlej Akhtar | Saabi Bhinder | DJ Flow | New Punjabi Song 2026",
+    "nameEn": "Mankirt Aulakh | Gurlej Akhtar | Saabi Bhinder | DJ Flow | New Punjabi Song 2026",
+    "singer": "Fake Friends",
+    "singerEn": "Fake Friends",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "cn0prFzMXEQ",
+    "youtubeId": "cn0prFzMXEQ",
+    "embedUrl": "https://www.youtube.com/embed/cn0prFzMXEQ",
+    "originalUrl": "https://www.youtube.com/watch?v=cn0prFzMXEQ",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/cn0prFzMXEQ/hqdefault.jpg",
+    "addedAt": "2026-12-30T13:55:43.652Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
