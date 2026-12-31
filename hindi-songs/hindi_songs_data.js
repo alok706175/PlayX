@@ -3812,5 +3812,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-31T14:09:47.669Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 303,
+    "name": "8K/4K Music Video | Emraan Hashmi | Mallika Sherawat | Anu Malik | Murder",
+    "nameEn": "8K/4K Music Video | Emraan Hashmi | Mallika Sherawat | Anu Malik | Murder",
+    "singer": "Bheegey Hont",
+    "singerEn": "Bheegey Hont",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "7lw0c9_MOK0",
+    "youtubeId": "7lw0c9_MOK0",
+    "embedUrl": "https://www.youtube.com/embed/7lw0c9_MOK0",
+    "originalUrl": "https://www.youtube.com/watch?v=7lw0c9_MOK0",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/7lw0c9_MOK0/hqdefault.jpg",
+    "addedAt": "2026-12-31T14:09:52.244Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
