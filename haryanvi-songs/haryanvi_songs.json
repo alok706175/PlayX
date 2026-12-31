@@ -196,5 +196,23 @@
     "addedAt": "2026-12-26T12:43:42.455Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 12,
+    "name": "SHARAAB Sukhwinder Singh",
+    "nameEn": "SHARAAB Sukhwinder Singh",
+    "singer": "Sapna Choudhary & Gautam Gulati",
+    "singerEn": "Sapna Choudhary & Gautam Gulati",
+    "category": "Haryanvi Songs",
+    "tag": "DJ Hits",
+    "videoId": "ju9ziWo9VPY",
+    "youtubeId": "ju9ziWo9VPY",
+    "embedUrl": "https://www.youtube.com/embed/ju9ziWo9VPY",
+    "originalUrl": "https://www.youtube.com/watch?v=ju9ziWo9VPY",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/ju9ziWo9VPY/hqdefault.jpg",
+    "addedAt": "2026-12-31T14:09:50.001Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
