@@ -3830,5 +3830,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-31T14:09:52.244Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 304,
+    "name": "Daddy Cool (KING Version)",
+    "nameEn": "Daddy Cool (KING Version)",
+    "singer": "Shah Rukh Khan, Kareena",
+    "singerEn": "Shah Rukh Khan, Kareena",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "2pIRdpQhvpU",
+    "youtubeId": "2pIRdpQhvpU",
+    "embedUrl": "https://www.youtube.com/embed/2pIRdpQhvpU",
+    "originalUrl": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/2pIRdpQhvpU/hqdefault.jpg",
+    "addedAt": "2026-12-31T14:09:59.896Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
