@@ -898,5 +898,23 @@
     "addedAt": "2027-01-01T14:46:09.888Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 52,
+    "name": "Punjabi Party Hits",
+    "nameEn": "Punjabi Party Hits",
+    "singer": "Back To Back Hits 2026",
+    "singerEn": "Back To Back Hits 2026",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "Wlt2mz5MW6M",
+    "youtubeId": "Wlt2mz5MW6M",
+    "embedUrl": "https://www.youtube.com/embed/Wlt2mz5MW6M",
+    "originalUrl": "https://www.youtube.com/watch?v=Wlt2mz5MW6M",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/Wlt2mz5MW6M/hqdefault.jpg",
+    "addedAt": "2027-01-01T14:46:11.766Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
