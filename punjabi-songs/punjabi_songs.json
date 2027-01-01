@@ -880,5 +880,23 @@
     "addedAt": "2026-12-30T13:55:45.754Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 51,
+    "name": "Bigul R Nait",
+    "nameEn": "Bigul R Nait",
+    "singer": "Deepak Dhillon",
+    "singerEn": "Deepak Dhillon",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "LDzibMdC-B4",
+    "youtubeId": "LDzibMdC-B4",
+    "embedUrl": "https://www.youtube.com/embed/LDzibMdC-B4",
+    "originalUrl": "https://www.youtube.com/watch?v=LDzibMdC-B4",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/LDzibMdC-B4/hqdefault.jpg",
+    "addedAt": "2027-01-01T14:46:09.888Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
