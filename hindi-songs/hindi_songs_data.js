@@ -3848,5 +3848,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2026-12-31T14:09:59.896Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 305,
+    "name": "New Year Party Mix 2027",
+    "nameEn": "New Year Party Mix 2027",
+    "singer": "Non Stop Party Songs",
+    "singerEn": "Non Stop Party Songs",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "FwKLhOGE_B0",
+    "youtubeId": "FwKLhOGE_B0",
+    "embedUrl": "https://www.youtube.com/embed/FwKLhOGE_B0",
+    "originalUrl": "https://www.youtube.com/watch?v=FwKLhOGE_B0",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/FwKLhOGE_B0/hqdefault.jpg",
+    "addedAt": "2027-01-01T14:45:50.865Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
