@@ -916,5 +916,23 @@
     "addedAt": "2027-01-01T14:46:11.766Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 53,
+    "name": "Sharabi",
+    "nameEn": "Sharabi",
+    "singer": "Gippy Grewal Ft Bohemia |Latest Punjabi Songs 2026 |New Punjabi Songs 2026 |Speed Records",
+    "singerEn": "Gippy Grewal Ft Bohemia |Latest Punjabi Songs 2026 |New Punjabi Songs 2026 |Speed Records",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "FyD1FaiQKm8",
+    "youtubeId": "FyD1FaiQKm8",
+    "embedUrl": "https://www.youtube.com/embed/FyD1FaiQKm8",
+    "originalUrl": "https://www.youtube.com/watch?v=FyD1FaiQKm8",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/FyD1FaiQKm8/hqdefault.jpg",
+    "addedAt": "2027-01-01T14:46:13.826Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
