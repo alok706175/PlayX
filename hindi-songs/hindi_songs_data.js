@@ -3866,5 +3866,23 @@ window.PLAYX_HINDI_SONGS_DATA = [
     "addedAt": "2027-01-01T14:45:50.865Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 306,
+    "name": "KING: Tere Bina Piya (Song)",
+    "nameEn": "KING: Tere Bina Piya (Song)",
+    "singer": "Shah Rukh Khan, Deepika",
+    "singerEn": "Shah Rukh Khan, Deepika",
+    "category": "Romantic",
+    "tag": "Bollywood Hits",
+    "videoId": "EJD51neM5Ko",
+    "youtubeId": "EJD51neM5Ko",
+    "embedUrl": "https://www.youtube.com/embed/EJD51neM5Ko",
+    "originalUrl": "https://www.youtube.com/watch?v=EJD51neM5Ko",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/EJD51neM5Ko/hqdefault.jpg",
+    "addedAt": "2027-01-02T13:20:21.038Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ];
