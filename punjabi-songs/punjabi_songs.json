@@ -934,5 +934,23 @@
     "addedAt": "2027-01-01T14:46:13.826Z",
     "status": "approved",
     "source": "youtube"
+  },
+  {
+    "id": 54,
+    "name": "Rang",
+    "nameEn": "Rang",
+    "singer": "Hustinder ft. Manni Sandhu",
+    "singerEn": "Hustinder ft. Manni Sandhu",
+    "category": "Punjabi Songs",
+    "tag": "Bhangra Beats",
+    "videoId": "W2S7vckhCkA",
+    "youtubeId": "W2S7vckhCkA",
+    "embedUrl": "https://www.youtube.com/embed/W2S7vckhCkA",
+    "originalUrl": "https://www.youtube.com/watch?v=W2S7vckhCkA",
+    "duration": "--:--",
+    "thumbnail": "https://i.ytimg.com/vi/W2S7vckhCkA/hqdefault.jpg",
+    "addedAt": "2027-01-02T13:20:33.144Z",
+    "status": "approved",
+    "source": "youtube"
   }
 ]
